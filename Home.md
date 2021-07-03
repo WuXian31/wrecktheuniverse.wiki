@@ -5,3 +5,5 @@
 | Sl | Name | Category |
 --- | --- | --- |
 | 01 | Harry | Wizard |
+
+![image](https://upload.wikimedia.org/wikipedia/en/d/d7/Harry_Potter_character_poster.jpg)
